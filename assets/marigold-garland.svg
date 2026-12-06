@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="256" viewBox="0 0 88 256">
+ <defs>
+  <linearGradient id="cord" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#926d32"/><stop offset=".5" stop-color="#d5b66c"/><stop offset="1" stop-color="#926d32"/></linearGradient>
+  <radialGradient id="flower"><stop stop-color="#ffd958"/><stop offset=".45" stop-color="#f2a900"/><stop offset="1" stop-color="#cf6d0d"/></radialGradient>
+  <g id="bloom" fill="url(#flower)" stroke="#d88912" stroke-width=".45">
+   <ellipse cy="-8" rx="4.1" ry="6.5"/><ellipse transform="rotate(45)" cy="-8" rx="4.1" ry="6.5"/><ellipse transform="rotate(90)" cy="-8" rx="4.1" ry="6.5"/><ellipse transform="rotate(135)" cy="-8" rx="4.1" ry="6.5"/><ellipse transform="rotate(180)" cy="-8" rx="4.1" ry="6.5"/><ellipse transform="rotate(225)" cy="-8" rx="4.1" ry="6.5"/><ellipse transform="rotate(270)" cy="-8" rx="4.1" ry="6.5"/><ellipse transform="rotate(315)" cy="-8" rx="4.1" ry="6.5"/><circle r="3.7" fill="#8d4510" stroke="#fbd15f"/>
+  </g>
+  <g id="jasmine" fill="#fff9e7" stroke="#d4b67b" stroke-width=".4"><ellipse cy="-5" rx="3" ry="5"/><ellipse transform="rotate(72)" cy="-5" rx="3" ry="5"/><ellipse transform="rotate(144)" cy="-5" rx="3" ry="5"/><ellipse transform="rotate(216)" cy="-5" rx="3" ry="5"/><ellipse transform="rotate(288)" cy="-5" rx="3" ry="5"/><circle r="1.7" fill="#d2a348"/></g>
+ </defs>
+ <path d="M44 0 C38 20 50 37 44 57 S38 88 44 110 S50 145 44 167 S38 198 44 220 S50 241 44 256" fill="none" stroke="url(#cord)" stroke-width="1.7"/>
+ <path d="M40 20q-18 7-22 17 17 0 24-9M48 48q18 7 22 17-17 0-24-9M40 83q-17 7-22 17 16 0 24-9M48 117q18 7 22 17-17 0-24-9M40 153q-18 7-22 17 17 0 24-9M48 188q18 7 22 17-17 0-24-9M40 222q-17 7-22 17 16 0 24-9" fill="#607044" stroke="#879054" stroke-width="1"/>
+ <g transform="translate(44 8) scale(.85)"><use href="#bloom"/></g><g transform="translate(44 37) scale(.52)"><use href="#jasmine"/></g><g transform="translate(44 66) scale(.86)"><use href="#bloom"/></g><g transform="translate(44 96) scale(.5)"><use href="#jasmine"/></g><g transform="translate(44 126) scale(.86)"><use href="#bloom"/></g><g transform="translate(44 156) scale(.5)"><use href="#jasmine"/></g><g transform="translate(44 186) scale(.86)"><use href="#bloom"/></g><g transform="translate(44 216) scale(.5)"><use href="#jasmine"/></g><g transform="translate(44 246) scale(.86)"><use href="#bloom"/></g>
+</svg>

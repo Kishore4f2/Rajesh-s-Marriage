@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Watercolor wedding hands clasped together">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff4df"/><stop offset="1" stop-color="#f1e0bf"/></linearGradient>
+    <linearGradient id="skin" x2=".2" y2="1"><stop stop-color="#edbd8e"/><stop offset=".58" stop-color="#cf9165"/><stop offset="1" stop-color="#a96547"/></linearGradient>
+    <linearGradient id="silkRed" x2="1" y2="1"><stop stop-color="#a62c28"/><stop offset=".45" stop-color="#6f171e"/><stop offset="1" stop-color="#c34932"/></linearGradient>
+    <linearGradient id="silkIvory" x2=".6" y2="1"><stop stop-color="#fff3d9"/><stop offset=".65" stop-color="#d8c39b"/><stop offset="1" stop-color="#af9060"/></linearGradient>
+    <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f5de9a"/><stop offset=".45" stop-color="#ae7b2f"/><stop offset="1" stop-color="#f0cf76"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#fff9e9" stop-opacity=".95"/><stop offset="1" stop-color="#fff9e9" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#paper)"/><ellipse cx="800" cy="455" rx="760" ry="470" fill="url(#glow)"/>
+  <path d="M0 0h490c64 75 86 158 54 250-33 96-77 155-163 204L0 552Z" fill="url(#silkRed)"/>
+  <path d="M0 28h451M0 490l351-75" stroke="url(#gold)" stroke-width="26"/><path d="M0 54h430M0 475l345-73" stroke="#f2d28b" stroke-width="5"/>
+  <path d="M1600 0h-390c-61 68-78 142-53 215 25 77 83 137 181 196l262 130Z" fill="url(#silkIvory)"/>
+  <path d="M1600 42h-374M1600 497l-299-85" stroke="url(#gold)" stroke-width="22"/><path d="M1600 66h-368M1600 479l-292-83" stroke="#9b7040" stroke-width="4" opacity=".7"/>
+  <g fill="none" stroke="#e7c987" stroke-width="5" opacity=".72"><path d="M42 102c110 20 188 84 255 160m-241-75c94 27 154 73 213 140M1360 112c-91 25-149 70-205 143m318-56c-105 22-178 70-243 136"/></g>
+  <path d="M352 343c76-49 142-84 218-113 55-21 93 5 75 43l-84 92 155-73c47-22 82 5 57 41l-92 77 119-39c47-15 70 17 38 48l-132 92c-66 46-140 44-206 7l-159-88c-49-27-42-61 11-87Z" fill="url(#skin)" stroke="#9c6244" stroke-width="6"/>
+  <path d="M1238 349c-67-36-135-61-206-83-53-16-85 16-59 48l112 79-173-50c-51-15-79 18-45 48l113 61-128-17c-49-7-66 29-29 55l146 70c73 35 144 22 202-25l141-114c43-35 29-67-24-72Z" fill="url(#skin)" stroke="#9c6244" stroke-width="6"/>
+  <path d="M690 365c32-30 80-47 135-45 62 2 101 22 128 56l-24 46c-39 35-90 53-143 50-67-3-113-27-140-62Z" fill="#dfaa7e" stroke="#a86d4d" stroke-width="5"/>
+  <path d="M718 390c39-20 91-24 142-11m-126 42c43-18 94-17 134-2m-96 38c28-8 58-8 83 0" fill="none" stroke="#a9554c" stroke-width="5" opacity=".55"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="12"><path d="M310 299q35-31 66-5l37 37-27 58-56-23-35-31Z"/><path d="M337 279q35-31 67-5l36 37-27 58-57-23-34-31Z"/><path d="M1264 287q-35-28-64 1l-32 40 31 55 53-26 32-34Z"/><path d="M1238 267q-36-28-65 1l-31 40 31 55 53-26 32-34Z"/></g>
+  <g fill="#8f2d2d" stroke="#f1d08a" stroke-width="3"><circle cx="354" cy="319" r="8"/><circle cx="383" cy="339" r="7"/><circle cx="1243" cy="310" r="8"/><circle cx="1211" cy="334" r="7"/></g>
+  <g fill="none" stroke="#9c4c42" stroke-width="4" opacity=".7"><path d="M892 418c-19-25-2-46 18-31 16 11 1 23-8 12m-60 35c-20-25-2-46 18-31 16 11 1 23-8 12m84 30c-18-23-2-42 16-29 15 10 0 21-8 11"/></g>
+  <path d="M62 700c332-101 647-72 914-11 258-21 458-4 624 38v173H0Z" fill="#fff5e4" opacity=".55"/>
+  <g fill="#b48a4d" opacity=".42"><circle cx="168" cy="621" r="6"/><circle cx="1440" cy="653" r="7"/><circle cx="1290" cy="731" r="4"/><circle cx="273" cy="746" r="5"/></g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-label="Watercolor Andhra village wedding landscape">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fff6df"/><stop offset=".62" stop-color="#f5e6c8"/><stop offset="1" stop-color="#e5cfaa"/></linearGradient>
+    <linearGradient id="water" x2="0" y2="1"><stop stop-color="#a7b59a"/><stop offset=".5" stop-color="#d0c49d"/><stop offset="1" stop-color="#7e9078"/></linearGradient>
+    <linearGradient id="palace" x2="0" y2="1"><stop stop-color="#e8c98c"/><stop offset="1" stop-color="#9b6c3e"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#fff9de" stop-opacity=".9"/><stop offset="1" stop-color="#fff6df" stop-opacity="0"/></radialGradient>
+    <g id="house"><path d="M0 48 55 6l57 42v77H0Z" fill="#c9a46c"/><path d="M-9 50 55 0l67 50" fill="none" stroke="#8b6037" stroke-width="8"/><path d="M16 71h24v54H16Zm51 0h28v24H67Z" fill="#876248"/><path d="M6 128h102" stroke="#815b39" stroke-width="6"/></g>
+    <g id="palm" fill="none" stroke-linecap="round"><path d="M0 156Q-8 55 0 0" stroke="#79552c" stroke-width="12"/><path d="M0 10Q-95-44-122 3q66-14 122 17Q-62 12-79 59q47-28 84-23Q-33 56-30 91q23-28 35-34Q-11 91 0 119Q12 91 32 57q-5 43 29 79Q42 75 23 34q42 4 82 31Q98 21 0 10Z" fill="#667449" stroke="#718252" stroke-width="5"/></g>
+  </defs>
+  <rect width="1600" height="1100" fill="url(#sky)"/><ellipse cx="760" cy="425" rx="920" ry="560" fill="url(#sun)"/>
+  <path d="M0 555c180-126 332-88 500-18 190-119 348-91 505-5 214-151 400-56 595-8v576H0Z" fill="#b0aa79" opacity=".45"/>
+  <path d="M0 641c239-120 416-85 622-5 178-103 381-71 570-22 180-71 286-59 408-25v511H0Z" fill="#76805e" opacity=".82"/>
+  <path d="M0 741c244-63 386-54 625 8 227-69 382-68 576-29 159-32 284-21 399 8v372H0Z" fill="#66734f"/>
+  <path d="M0 817c264-63 475-10 701 30 227-35 431-56 899-7v260H0Z" fill="url(#water)"/>
+  <path d="M0 834c300-43 474 7 705 42 270-37 517-66 895-32M0 889c237-20 430 37 709 64 313-33 534-59 891-31M0 965c265-33 520 37 750 58 337-34 540-51 850-14" fill="none" stroke="#f1ddad" stroke-width="8" opacity=".62"/>
+  <g opacity=".84"><use href="#house" transform="translate(20 590) scale(.78)"/><use href="#house" transform="translate(150 560) scale(.92)"/><use href="#house" transform="translate(290 600) scale(.7)"/><use href="#house" transform="translate(1230 548) scale(.82)"/><use href="#house" transform="translate(1380 580) scale(.7)"/></g>
+  <g fill="#d4aa66" stroke="#87603a" stroke-width="5"><path d="M540 690h520v122H540Z"/><path d="M512 690q287-142 576 0Z" fill="url(#palace)"/><path d="M630 618h80v72h-80Zm350-5h82v77h-82Z" fill="url(#palace)"/><path d="M650 618q20-65 41-1 22-66 42 1Zm350-1q20-68 41-2 23-63 42 2Z" fill="url(#palace)"/><path d="M762 691v-83l38-50 40 50v83Zm-22-1v-54l60-80 63 80v54Z" fill="#b88b52"/><path d="M780 688v-75h42v75" fill="#745033"/><path d="M570 755h462M600 790h403" fill="none" stroke="#f1d79c" stroke-width="7"/></g>
+  <g opacity=".9"><use href="#palm" transform="translate(110 565) scale(.82)"/><use href="#palm" transform="translate(1450 545) scale(.92)"/><use href="#palm" transform="translate(1330 625) scale(.58)"/></g>
+  <g fill="#f1d195" opacity=".65"><circle cx="164" cy="716" r="8"/><circle cx="1240" cy="734" r="9"/><circle cx="310" cy="790" r="6"/><circle cx="1130" cy="823" r="7"/></g>
+  <path d="M0 1090c260-70 450-20 681 3 300-44 587-27 919-4" fill="none" stroke="#91643c" stroke-width="12" opacity=".35"/>
+</svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" preserveAspectRatio="xMidYMin slice">
+  <defs>
+    <linearGradient id="cord" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8c6223"/>
+      <stop offset=".5" stop-color="#e3c06f"/>
+      <stop offset="1" stop-color="#8c6223"/>
+    </linearGradient>
+    <linearGradient id="mango" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5d7839"/>
+      <stop offset=".65" stop-color="#435a27"/>
+      <stop offset="1" stop-color="#2e4019"/>
+    </linearGradient>
+    <radialGradient id="marigold" cx=".4" cy=".35" r=".65">
+      <stop offset="0" stop-color="#ffe268"/>
+      <stop offset=".48" stop-color="#f2a208"/>
+      <stop offset="1" stop-color="#c95d09"/>
+    </radialGradient>
+    <radialGradient id="jasmine" cx=".4" cy=".4" r=".6">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".7" stop-color="#fff5da"/>
+      <stop offset="1" stop-color="#dfca98"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fae49e"/>
+      <stop offset=".45" stop-color="#c89438"/>
+      <stop offset="1" stop-color="#7c5015"/>
+    </linearGradient>
+    <g id="leaf">
+      <path d="M0 0 C-10 18 -13 44 0 68 C13 44 10 18 0 0Z" fill="url(#mango)" stroke="#2b3d17" stroke-width=".9"/>
+      <path d="M0 3 L0 63" stroke="#99b065" stroke-width="1.1" opacity=".75"/>
+      <path d="M0 18 L-6 27 M0 28 L-7 38 M0 39 L-5 48 M0 18 L6 27 M0 28 L7 38 M0 39 L5 48" stroke="#7d954e" stroke-width=".75" opacity=".6"/>
+    </g>
+    <g id="bloom">
+      <circle r="13" fill="url(#marigold)" stroke="#b65a09" stroke-width=".7"/>
+      <circle r="9.5" fill="none" stroke="#ffd859" stroke-width="1.4" stroke-dasharray="2.6 2.1"/>
+      <circle r="4.5" fill="#9c4208" stroke="#ffe175" stroke-width=".9"/>
+    </g>
+    <g id="bud">
+      <circle r="5.5" fill="url(#jasmine)" stroke="#cfb47a" stroke-width=".6"/>
+      <circle r="1.8" fill="#d9a845"/>
+    </g>
+    <g id="bell">
+      <line x1="0" y1="0" x2="0" y2="15" stroke="#9d7129" stroke-width="1.6"/>
+      <circle cx="0" cy="17" r="3" fill="url(#brass)"/>
+      <path d="M-11 38 C-10 24 -6 18 0 18 C6 18 10 24 11 38 L14 42 L-14 42 Z" fill="url(#brass)" stroke="#704712" stroke-width=".9"/>
+      <circle cx="0" cy="44" r="2.8" fill="#a87424"/>
+    </g>
+  </defs>
+
+  <!-- Scalloped toran cords -->
+  <path d="M-10 14 Q 150 64 300 16 Q 450 64 600 16 Q 750 64 900 16 Q 1050 64 1210 14" fill="none" stroke="url(#cord)" stroke-width="3.2"/>
+  <path d="M-10 8 Q 150 48 300 10 Q 450 48 600 10 Q 750 48 900 10 Q 1050 48 1210 8" fill="none" stroke="url(#cord)" stroke-width="1.8" opacity=".8"/>
+
+  <!-- Mango leaves across arches -->
+  <g transform="translate(52 24) rotate(8)"><use href="#leaf"/></g>
+  <g transform="translate(105 32) rotate(4)"><use href="#leaf"/></g>
+  <g transform="translate(158 37) rotate(0)"><use href="#leaf"/></g>
+  <g transform="translate(212 33) rotate(-4)"><use href="#leaf"/></g>
+  <g transform="translate(262 24) rotate(-8)"><use href="#leaf"/></g>
+
+  <g transform="translate(348 24) rotate(8)"><use href="#leaf"/></g>
+  <g transform="translate(402 33) rotate(4)"><use href="#leaf"/></g>
+  <g transform="translate(455 37) rotate(0)"><use href="#leaf"/></g>
+  <g transform="translate(508 33) rotate(-4)"><use href="#leaf"/></g>
+  <g transform="translate(558 24) rotate(-8)"><use href="#leaf"/></g>
+
+  <g transform="translate(642 24) rotate(8)"><use href="#leaf"/></g>
+  <g transform="translate(696 33) rotate(4)"><use href="#leaf"/></g>
+  <g transform="translate(749 37) rotate(0)"><use href="#leaf"/></g>
+  <g transform="translate(802 33) rotate(-4)"><use href="#leaf"/></g>
+  <g transform="translate(852 24) rotate(-8)"><use href="#leaf"/></g>
+
+  <g transform="translate(938 24) rotate(8)"><use href="#leaf"/></g>
+  <g transform="translate(992 33) rotate(4)"><use href="#leaf"/></g>
+  <g transform="translate(1045 37) rotate(0)"><use href="#leaf"/></g>
+  <g transform="translate(1098 33) rotate(-4)"><use href="#leaf"/></g>
+  <g transform="translate(1148 24) rotate(-8)"><use href="#leaf"/></g>
+
+  <!-- Hanging brass bells at swag peaks -->
+  <g transform="translate(300 22)"><use href="#bell"/></g>
+  <g transform="translate(600 22) scale(1.12)"><use href="#bell"/></g>
+  <g transform="translate(900 22)"><use href="#bell"/></g>
+
+  <!-- Marigold and jasmine blooms along the garland -->
+  <g transform="translate(32 18) scale(.85)"><use href="#bloom"/></g>
+  <g transform="translate(78 28)"><use href="#bud"/></g>
+  <g transform="translate(128 36) scale(.95)"><use href="#bloom"/></g>
+  <g transform="translate(184 37)"><use href="#bud"/></g>
+  <g transform="translate(236 30) scale(.92)"><use href="#bloom"/></g>
+  <g transform="translate(300 18) scale(1.06)"><use href="#bloom"/></g>
+
+  <g transform="translate(368 29) scale(.9)"><use href="#bloom"/></g>
+  <g transform="translate(425 36)"><use href="#bud"/></g>
+  <g transform="translate(480 37) scale(.95)"><use href="#bloom"/></g>
+  <g transform="translate(534 30)"><use href="#bud"/></g>
+  <g transform="translate(600 18) scale(1.14)"><use href="#bloom"/></g>
+
+  <g transform="translate(666 30)"><use href="#bud"/></g>
+  <g transform="translate(720 37) scale(.95)"><use href="#bloom"/></g>
+  <g transform="translate(775 36)"><use href="#bud"/></g>
+  <g transform="translate(832 29) scale(.9)"><use href="#bloom"/></g>
+  <g transform="translate(900 18) scale(1.06)"><use href="#bloom"/></g>
+
+  <g transform="translate(964 30) scale(.92)"><use href="#bloom"/></g>
+  <g transform="translate(1016 37)"><use href="#bud"/></g>
+  <g transform="translate(1072 36) scale(.95)"><use href="#bloom"/></g>
+  <g transform="translate(1122 28)"><use href="#bud"/></g>
+  <g transform="translate(1168 18) scale(.85)"><use href="#bloom"/></g>
+</svg>
