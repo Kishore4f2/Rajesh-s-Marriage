@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#872430"/>
+      <stop offset=".6" stop-color="#6d2028"/>
+      <stop offset="1" stop-color="#401117"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fae4a6"/>
+      <stop offset=".5" stop-color="#d8b263"/>
+      <stop offset="1" stop-color="#9e7027"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#bg)" stroke="url(#gold)" stroke-width="2.5"/>
+  <circle cx="32" cy="32" r="25.5" fill="none" stroke="#f0d797" stroke-width=".9" opacity=".65"/>
+  <!-- Sacred lotus petals at base -->
+  <path d="M32 48 C25 46 21 41 20 35 C25 36 29 40 32 46 C35 40 39 36 44 35 C43 41 39 46 32 48Z" fill="url(#gold)" opacity=".92"/>
+  <path d="M32 47 C29 41 29 36 32 32 C35 36 35 41 32 47Z" fill="#fff4d2"/>
+  <!-- Glowing kalash / flame & auspicious bindu above lotus -->
+  <circle cx="32" cy="22" r="6" fill="none" stroke="url(#gold)" stroke-width="1.8"/>
+  <path d="M32 12 C35 16 35.5 20 32 24 C28.5 20 29 16 32 12Z" fill="#fae4a6"/>
+</svg>

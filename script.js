@@ -134,6 +134,7 @@ function startScrollReveals() {
   }
   revealItems.forEach((item) => item.classList.add("reveal"));
   window.addEventListener("scroll", revealVisibleItems, { passive: true });
+  updatePageState();
   revealVisibleItems();
 }
 window.addEventListener("scroll", updatePageState, { passive: true });
